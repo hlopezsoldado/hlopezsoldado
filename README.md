@@ -6,7 +6,7 @@
 <!-- TEXTO DE ESCRITURA DINÁMICA -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=79C0FF&background=0D1117&center=true&vCenter=true&width=620&height=55&lines=Learning+and+building+real-world+software;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+PHP+%E2%80%A2+Python;Thymeleaf+%E2%80%A2+HTML5+%E2%80%A2+CSS3+%E2%80%A2+JavaScript;Nothingan+Pri+S.A.+Project+(GitHub)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=79C0FF&background=0D1117&center=true&vCenter=true&width=620&height=55&lines=Learning+and+building+real-world+software;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Node.js+%E2%80%A2+Python;Thymeleaf+%E2%80%A2+HTML5+%E2%80%A2+Tailwind+CSS+%E2%80%A2+JavaScript;Nothingan+Pri+S.A.+%26+FactuFlash+PRO+(GitHub)" alt="Typing SVG" />
   </a>
 </div>
 
@@ -41,8 +41,8 @@ Hi! I'm **Hugo López**, a Higher Technician student in **Multiplatform Applicat
       <h3>🚀 My Profile & Learning Path</h3>
       <ul>
         <li>🎓 <b>Current Education:</b> Studying <b>DAM (Multiplatform Application Development)</b>, focused on layered software architecture and clean code.</li>
-        <li>🔭 <b>Featured Project:</b> Co-developed <b>Nothingan Pri S.A.</b>, an integral ERP/CRM vehicle rental platform, leading the <b>Agent Management module</b>, real-time agent dashboard, and role-based security.</li>
-        <li>🗄️ <b>Hybrid Data Persistence:</b> Experience combining relational databases (<b>MySQL / JPA</b>) with document-based NoSQL storage (<b>MongoDB</b>).</li>
+        <li>🔭 <b>Featured Projects:</b> Co-developed <b>Nothingan Pri S.A.</b> (an integral ERP/CRM vehicle rental platform) and built <b>FactuFlash PRO v2.0</b> (a full-stack invoicing & quoting PWA).</li>
+        <li>🗄️ <b>Hybrid Data Persistence:</b> Experience combining relational databases (<b>MySQL / JPA</b>) with NoSQL document storage (<b>MongoDB</b>) and fault-tolerant atomic JSON engines.</li>
         <li>🤝 <b>Agile Teamwork:</b> Hands-on experience working in Scrum sprints using <b>Jira</b>, UI prototyping in <b>Figma</b>, and version control on <b>GitHub</b>.</li>
         <li>📍 <b>Location:</b> Barcelona / Terrassa, Spain.</li>
       </ul>
@@ -120,7 +120,7 @@ Languages, frameworks, databases, tools, and operating systems I work with durin
 
 ---
 
-## 📂 Featured Project
+## 📂 Featured Projects
 
 <table>
   <tr>
@@ -150,6 +150,33 @@ Languages, frameworks, databases, tools, and operating systems I work with durin
   </tr>
 </table>
 
+<br/>
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>⚡ FactuFlash PRO v2.0 — Full-Stack Invoicing & Quoting PWA</h3>
+      <p>
+        Autonomous full-stack invoicing and quoting platform with live A4 PDF generation, financial dashboard, and offline PWA support.
+      </p>
+      <ul>
+        <li><b>Fault-Tolerant Hybrid Persistence:</b> Seamless failover between <b>MySQL</b> and an atomic JSON storage engine built with <b>Node.js & Express</b>.</li>
+        <li><b>Real-Time Financial Engine:</b> Dynamic calculation of VAT, IRPF withholdings, discounts, 1-click quote-to-invoice conversion, and <code>html2pdf.js</code> export.</li>
+        <li><b>Security & Offline PWA:</b> Password hashing with <code>bcryptjs</code>, XSS sanitization, and Service Worker caching.</li>
+      </ul>
+      <p>
+        <a href="https://factuflash-pro.onrender.com" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=0d1117" alt="Live Demo" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/hlopezsoldado/factuflash-pro" target="_blank">
+          <img src="https://img.shields.io/badge/View_Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View FactuFlash on GitHub" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## ⚙️ Engineering & Development Practices
@@ -159,15 +186,15 @@ Languages, frameworks, databases, tools, and operating systems I work with durin
     <td width="50%" valign="top">
       <h4>🏗️ Architecture & Data Design</h4>
       <ul>
-        <li><b>Layered MVC Architecture:</b> Clean separation between entities, repositories, services, controllers, and Thymeleaf views.</li>
-        <li><b>Hybrid Persistence:</b> Relational integrity in <b>MySQL</b> for core business entities (clients, fleet, bookings) paired with <b>MongoDB</b> collections for documents, inspection photos, notifications, and system logs.</li>
+        <li><b>Layered MVC Architecture:</b> Clean separation between entities, repositories, services, controllers, and views.</li>
+        <li><b>Hybrid Persistence:</b> Relational integrity in <b>MySQL</b> paired with <b>MongoDB</b> collections and atomic JSON storage engines for zero-downtime operation.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>🔒 Security, QA & Agile</h4>
       <ul>
-        <li><b>Security & Testing:</b> Password hashing, HTTPS transport, role-based access control, and <b>JUnit</b> service unit tests.</li>
-        <li><b>Scrum & Jira Workflow:</b> Iterative 4-sprint development with backlog grooming, UML/ER modeling, Figma UI prototyping, and Git branch reviews.</li>
+        <li><b>Security & Testing:</b> Password hashing (BCrypt), HTTPS transport, XSS protection, role-based access control, and <b>JUnit</b> service unit tests.</li>
+        <li><b>Scrum & Jira Workflow:</b> Iterative sprint development with backlog grooming, UML/ER modeling, Figma UI prototyping, and Git branch reviews.</li>
       </ul>
     </td>
   </tr>
